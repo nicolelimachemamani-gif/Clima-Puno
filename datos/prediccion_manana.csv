@@ -1,0 +1,14 @@
+﻿provincia,capital,latitud,longitud,altitud,zona,probabilidad_helada,alerta,fecha
+Lampa,Lampa,-15.36,-70.37,4381.29,Altiplano,17.867,Baja,2026-01-01
+Carabaya,Macusani,-14.07,-70.43,4350.06,Cordillera,28.927,Baja,2026-01-01
+Melgar,Ayaviri,-14.88,-70.59,4266.04,Altiplano,15.487,Baja,2026-01-01
+Puno,Puno,-15.84,-70.02,4105.46,Circunlacustre,0.462,Baja,2026-01-01
+Azángaro,Azángaro,-14.91,-70.19,4054.94,Altiplano,2.54,Baja,2026-01-01
+Huancané,Huancané,-15.2,-69.76,4054.94,Circunlacustre,2.566,Baja,2026-01-01
+San Antonio de Putina,Putina,-14.91,-69.87,4054.94,Altiplano,2.566,Baja,2026-01-01
+Moho,Moho,-15.36,-69.5,3947.35,Circunlacustre,0.0,Baja,2026-01-01
+Chucuito,Juli,-16.21,-69.46,3904.46,Circunlacustre,0.0,Baja,2026-01-01
+El Collao,Ilave,-16.09,-69.64,3904.46,Circunlacustre,0.0,Baja,2026-01-01
+Yunguyo,Yunguyo,-16.25,-69.09,3904.46,Circunlacustre,0.0,Baja,2026-01-01
+San Román,Juliaca,-15.5,-70.13,3878.44,Altiplano,0.0,Baja,2026-01-01
+Sandia,Sandia,-14.32,-69.47,3668.42,Ceja de selva,0.0,Baja,2026-01-01

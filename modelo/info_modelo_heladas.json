@@ -1,0 +1,40 @@
+{
+  "modelo": "Gradient Boosting",
+  "variables_entrada": [
+    "mes_sin",
+    "mes_cos",
+    "doy_sin",
+    "doy_cos",
+    "amplitud_hace1",
+    "altitud",
+    "latitud",
+    "longitud",
+    "tmin_hace1",
+    "tmin_hace2",
+    "tmin_hace3",
+    "tmax_hace1",
+    "tmax_hace2",
+    "tmax_hace3",
+    "humedad_hace1",
+    "humedad_hace2",
+    "humedad_hace3",
+    "viento_hace1",
+    "viento_hace2",
+    "viento_hace3",
+    "lluvia_hace1",
+    "lluvia_hace2",
+    "lluvia_hace3",
+    "tmin_prom7",
+    "tmax_prom7",
+    "humedad_prom7",
+    "viento_prom7",
+    "lluvia_prom7"
+  ],
+  "metricas_prueba": {
+    "Exactitud": 0.9217,
+    "Precisión": 0.7154,
+    "Sensibilidad": 0.9073,
+    "F1": 0.8,
+    "AUC": 0.9756
+  }
+}

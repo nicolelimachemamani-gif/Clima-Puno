@@ -1,0 +1,157 @@
+﻿provincia,mes_nombre,probabilidad_helada,mes
+Lampa,Ene,16.305,1
+Carabaya,Ene,16.286,1
+Melgar,Ene,11.059,1
+Puno,Ene,2.154,1
+Azángaro,Ene,5.162,1
+Huancané,Ene,5.084,1
+San Antonio de Putina,Ene,5.085,1
+Moho,Ene,0.092,1
+Chucuito,Ene,0.029,1
+El Collao,Ene,0.029,1
+Yunguyo,Ene,0.029,1
+San Román,Ene,0.967,1
+Sandia,Ene,0.281,1
+Lampa,Feb,14.147,2
+Carabaya,Feb,13.546,2
+Melgar,Feb,9.166,2
+Puno,Feb,0.934,2
+Azángaro,Feb,4.858,2
+Huancané,Feb,4.796,2
+San Antonio de Putina,Feb,4.783,2
+Moho,Feb,0.025,2
+Chucuito,Feb,0.008,2
+El Collao,Feb,0.008,2
+Yunguyo,Feb,0.008,2
+San Román,Feb,0.267,2
+Sandia,Feb,0.331,2
+Lampa,Mar,13.254,3
+Carabaya,Mar,17.489,3
+Melgar,Mar,10.437,3
+Puno,Mar,2.043,3
+Azángaro,Mar,6.91,3
+Huancané,Mar,6.765,3
+San Antonio de Putina,Mar,6.758,3
+Moho,Mar,0.021,3
+Chucuito,Mar,0.025,3
+El Collao,Mar,0.025,3
+Yunguyo,Mar,0.025,3
+San Román,Mar,0.926,3
+Sandia,Mar,0.264,3
+Lampa,Abr,41.68,4
+Carabaya,Abr,22.395,4
+Melgar,Abr,30.638,4
+Puno,Abr,13.635,4
+Azángaro,Abr,17.649,4
+Huancané,Abr,17.542,4
+San Antonio de Putina,Abr,17.519,4
+Moho,Abr,0.085,4
+Chucuito,Abr,0.033,4
+El Collao,Abr,0.033,4
+Yunguyo,Abr,0.033,4
+San Román,Abr,6.101,4
+Sandia,Abr,1.048,4
+Lampa,May,68.049,5
+Carabaya,May,43.107,5
+Melgar,May,60.35,5
+Puno,May,31.414,5
+Azángaro,May,44.424,5
+Huancané,May,43.918,5
+San Antonio de Putina,May,43.956,5
+Moho,May,1.224,5
+Chucuito,May,0.097,5
+El Collao,May,0.099,5
+Yunguyo,May,0.097,5
+San Román,May,20.193,5
+Sandia,May,7.347,5
+Lampa,Jun,98.993,6
+Carabaya,Jun,83.152,6
+Melgar,Jun,96.966,6
+Puno,Jun,74.684,6
+Azángaro,Jun,87.762,6
+Huancané,Jun,87.751,6
+San Antonio de Putina,Jun,87.791,6
+Moho,Jun,2.981,6
+Chucuito,Jun,0.5,6
+El Collao,Jun,0.49,6
+Yunguyo,Jun,0.5,6
+San Román,Jun,53.693,6
+Sandia,Jun,19.288,6
+Lampa,Jul,99.221,7
+Carabaya,Jul,92.989,7
+Melgar,Jul,98.085,7
+Puno,Jul,71.952,7
+Azángaro,Jul,94.141,7
+Huancané,Jul,94.12,7
+San Antonio de Putina,Jul,94.137,7
+Moho,Jul,8.379,7
+Chucuito,Jul,1.169,7
+El Collao,Jul,1.208,7
+Yunguyo,Jul,1.166,7
+San Román,Jul,59.786,7
+Sandia,Jul,32.939,7
+Lampa,Ago,98.831,8
+Carabaya,Ago,88.882,8
+Melgar,Ago,95.012,8
+Puno,Ago,63.928,8
+Azángaro,Ago,82.548,8
+Huancané,Ago,82.428,8
+San Antonio de Putina,Ago,82.437,8
+Moho,Ago,2.266,8
+Chucuito,Ago,0.322,8
+El Collao,Ago,0.331,8
+Yunguyo,Ago,0.322,8
+San Román,Ago,45.043,8
+Sandia,Ago,18.663,8
+Lampa,Set,74.91,9
+Carabaya,Set,63.812,9
+Melgar,Set,62.954,9
+Puno,Set,16.235,9
+Azángaro,Set,35.049,9
+Huancané,Set,34.95,9
+San Antonio de Putina,Set,34.965,9
+Moho,Set,0.455,9
+Chucuito,Set,0.097,9
+El Collao,Set,0.086,9
+Yunguyo,Set,0.097,9
+San Román,Set,7.955,9
+Sandia,Set,3.039,9
+Lampa,Oct,52.241,10
+Carabaya,Oct,34.838,10
+Melgar,Oct,38.155,10
+Puno,Oct,9.407,10
+Azángaro,Oct,14.697,10
+Huancané,Oct,14.431,10
+San Antonio de Putina,Oct,14.408,10
+Moho,Oct,0.106,10
+Chucuito,Oct,0.054,10
+El Collao,Oct,0.054,10
+Yunguyo,Oct,0.054,10
+San Román,Oct,3.094,10
+Sandia,Oct,0.629,10
+Lampa,Nov,35.541,11
+Carabaya,Nov,19.882,11
+Melgar,Nov,23.167,11
+Puno,Nov,5.309,11
+Azángaro,Nov,4.99,11
+Huancané,Nov,4.924,11
+San Antonio de Putina,Nov,4.894,11
+Moho,Nov,0.027,11
+Chucuito,Nov,0.021,11
+El Collao,Nov,0.021,11
+Yunguyo,Nov,0.021,11
+San Román,Nov,0.8,11
+Sandia,Nov,0.208,11
+Lampa,Dic,30.737,12
+Carabaya,Dic,17.074,12
+Melgar,Dic,17.834,12
+Puno,Dic,3.376,12
+Azángaro,Dic,3.13,12
+Huancané,Dic,3.055,12
+San Antonio de Putina,Dic,3.052,12
+Moho,Dic,0.017,12
+Chucuito,Dic,0.032,12
+El Collao,Dic,0.032,12
+Yunguyo,Dic,0.032,12
+San Román,Dic,0.804,12
+Sandia,Dic,0.427,12

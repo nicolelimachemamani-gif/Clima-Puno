@@ -1,0 +1,29 @@
+﻿variable,importancia
+Temp. mínima hace 1 día,0.238
+Temp. mínima prom. 7 días,0.176
+Temp. mínima hace 2 días,0.121
+Temp. mínima hace 3 días,0.098
+Altitud,0.048
+Día del año (coseno),0.045
+Longitud,0.036
+Amplitud térmica de ayer,0.027
+Mes (coseno),0.026
+Humedad hace 1 día,0.018
+Latitud,0.017
+Lluvia prom. 7 días,0.016
+Viento hace 1 día,0.012
+Lluvia hace 1 día,0.012
+Temp. máxima hace 1 día,0.011
+Temp. máxima prom. 7 días,0.01
+Día del año (seno),0.009
+Viento prom. 7 días,0.009
+Temp. máxima hace 2 días,0.008
+Humedad hace 2 días,0.008
+Humedad prom. 7 días,0.008
+Lluvia hace 2 días,0.008
+Temp. máxima hace 3 días,0.007
+Viento hace 2 días,0.007
+Viento hace 3 días,0.007
+Humedad hace 3 días,0.007
+Lluvia hace 3 días,0.006
+Mes (seno),0.004
